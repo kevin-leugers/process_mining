@@ -1,0 +1,22 @@
+# Raw downloaded data (large CSVs, re-downloadable via run_pipeline.py)
+data/raw/
+
+# Processed data (derived, re-generatable)
+data/processed/
+
+# Trained model binaries
+outputs/models/
+
+# Event log (large CSV, re-generatable)
+outputs/logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
